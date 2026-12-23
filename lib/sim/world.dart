@@ -23,7 +23,7 @@ double _dist(double ax, double az, double bx, double bz) =>
 class World {
   World(this.profile, {int seed = 5, this.crowds = true}) : _r = Random(seed) {
     health = maxHealth;
-    x = -44;
+    x = -36;
     z = -70;
     for (final (t, px, pz, yaw) in const [
       (CarType.hatch, -30.0, -72.5, pi / 2),

@@ -3,7 +3,7 @@
 | Field | Value |
 |---|---|
 | Package name (Android) and bundle ID (iOS) | `com.marjan.openworld.drivinggame` |
-| Version | 1.0.0 (1) |
+| Version | 1.0.0 (2) |
 | Privacy policy | https://sameer348.github.io/Marjan-Moonsoon-Run/privacy.html |
 | Website | https://sameer348.github.io/Marjan-Moonsoon-Run/ |
 | Support | https://github.com/Sameer348/Marjan-Moonsoon-Run/issues |
