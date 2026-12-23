@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://sameer348.github.io/Marjan-Moonsoon-Run/sitemap.xml

@@ -1,0 +1,71 @@
+:root { --ink: #10201f; --teal: #0e8c86; --deep: #0a5f5b; --gold: #f2a71b; --red: #d9412b; --cream: #f6ebd3; --ease: cubic-bezier(.23, 1, .32, 1); }
+* { box-sizing: border-box; margin: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--cream); color: var(--ink); font: 400 1.0625rem/1.6 "Avenir Next", "Segoe UI", Roboto, system-ui, sans-serif; }
+h1, h2, h3, .btn { font-family: "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", Impact, sans-serif; font-weight: 900; line-height: 1.02; text-wrap: balance; }
+h2 { font-size: clamp(2.1rem, 5vw, 3.4rem); }
+h3 { font-size: 1.55rem; }
+a { color: inherit; }
+img { display: block; max-width: 100%; height: auto; }
+.wrap { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+
+/* The painted edge of a truck: diamonds on vermilion. */
+.trim { height: 24px; background: var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='24'%3E%3Cpath d='M14 3l9 9-9 9-9-9z' fill='%23f2a71b'/%3E%3Cpath d='M42 3l9 9-9 9-9-9z' fill='%23f6ebd3'/%3E%3Cpath d='M70 3l9 9-9 9-9-9z' fill='%230e8c86'/%3E%3C/svg%3E") repeat-x; }
+
+.hero { position: relative; min-height: min(92svh, 820px); display: grid; align-items: end; color: var(--cream); background: var(--ink); isolation: isolate; overflow: hidden; }
+.hero > img { position: absolute; top: 0; left: 0; width: 130%; max-width: none; height: 100%; object-fit: cover; object-position: 48% 50%; z-index: -2; }
+.hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgb(16 32 31 / .94) 8%, rgb(16 32 31 / .55) 45%, rgb(16 32 31 / 0) 78%); }
+.hero .wrap { padding-block: 3rem; }
+.hero h1 { text-transform: uppercase; color: var(--gold); font-size: clamp(4.4rem, 17vw, 9rem); line-height: .84; text-shadow: .04em .04em 0 var(--red); }
+.hero h1 span { display: block; color: var(--cream); font-size: .44em; line-height: 1.05; margin-top: .16em; text-shadow: none; }
+.hero p { max-width: 34rem; font-size: 1.2rem; margin: 1.1rem 0 1.6rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .9rem; align-items: center; }
+.btn { display: inline-block; padding: .95rem 1.5rem; border-radius: 10px; font-size: 1.3rem; text-decoration: none; background: var(--gold); color: var(--ink); transition: transform 160ms var(--ease); }
+.btn.alt { background: rgb(16 32 31 / .75); color: var(--cream); box-shadow: inset 0 0 0 2px var(--cream); }
+.btn:active { transform: scale(.97); }
+@media (hover: hover) and (pointer: fine) { .btn:hover { transform: translateY(-2px); } .btn:active { transform: scale(.97); } }
+
+section { padding-block: clamp(3.5rem, 8vw, 6rem); }
+.story { display: grid; gap: 2rem clamp(2rem, 6vw, 5rem); grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); align-items: center; }
+.story p + p { margin-top: 1rem; }
+.story h2 { margin-bottom: 1.1rem; }
+.shot { border: 5px solid var(--cream); border-radius: 18px; }
+.story .shot { border-color: var(--ink); }
+
+.teal { background: var(--deep); color: var(--cream); }
+.reel { display: grid; grid-auto-flow: column; grid-auto-columns: min(82vw, 640px); gap: 1.2rem; margin-top: 2rem; padding: .25rem max(1.25rem, (100vw - 1120px) / 2) 1.25rem; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: max(1.25rem, (100vw - 1120px) / 2); scrollbar-color: var(--gold) transparent; }
+.reel figure { scroll-snap-align: start; }
+.reel figcaption { margin-top: .7rem; font-weight: 600; }
+
+.rides { margin-top: 2rem; border-top: 3px solid var(--ink); }
+.rides div { display: grid; grid-template-columns: minmax(8rem, 1fr) 2fr 6rem; gap: .3rem 1.5rem; align-items: baseline; padding: .85rem 0; border-bottom: 1px solid rgb(16 32 31 / .25); }
+.rides dt { font: 900 1.5rem/1.1 "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", Impact, sans-serif; }
+.rides dd:last-child { text-align: right; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; }
+
+.dark { background: var(--ink); color: var(--cream); }
+.plain { display: grid; gap: 2rem 3rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); margin-top: 2rem; }
+.plain h3 { color: var(--gold); margin-bottom: .35rem; }
+.get { display: grid; grid-template-columns: auto 1fr; gap: 1.5rem 2rem; align-items: center; }
+.get img { width: clamp(96px, 18vw, 176px); border-radius: 22%; }
+.get p { margin: .6rem 0 1.2rem; max-width: 38rem; }
+.get .btn { background: var(--red); color: #fff; }
+footer { background: var(--ink); color: var(--cream); padding: 2rem 0; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: .6rem 1.8rem; }
+footer a { padding-block: .4rem; }
+footer span { margin-right: auto; padding-block: .4rem; }
+
+.page { max-width: 44rem; padding-block: 3.5rem 5rem; }
+.page h1 { font-size: clamp(2.5rem, 8vw, 4rem); margin: 1.5rem 0 .6rem; }
+.page h2 { font-size: 1.7rem; margin: 2.2rem 0 .5rem; }
+.page code { overflow-wrap: anywhere; }
+.page ul { padding-left: 1.2rem; }
+
+@media (max-width: 560px) {
+  .hero > img { width: 100%; height: 60%; object-position: 47% 50%; }
+  .hero::after { background: linear-gradient(to top, var(--ink) 41%, rgb(16 32 31 / 0) 62%); }
+  .rides div { grid-template-columns: 1fr auto; }
+  .rides dd:nth-of-type(1) { grid-column: 1 / -1; grid-row: 2; }
+  .get { grid-template-columns: 1fr; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn { transition: none; } }
